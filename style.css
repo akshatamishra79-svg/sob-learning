@@ -1,8 +1,8 @@
 :root {
     color-scheme: light;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #1f2937;
-    background: #f3f4f6;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #172033;
+    background: #eef2ff;
 }
 
 * {
@@ -13,12 +13,15 @@ body {
     max-width: 720px;
     margin: 0 auto;
     padding: 48px 32px;
+    background: #ffffff;
     line-height: 1.6;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(79, 70, 229, 0.15);
 }
 
 h1,
 h2 {
-    color: #111827;
+    color: #5b21b6;
 }
 
 h1 {
@@ -37,9 +40,9 @@ p {
 ul {
     margin: 0;
     padding: 20px 20px 20px 44px;
-    border: 1px solid #d1d5db;
-    border-radius: 8px;
-    background: #ffffff;
+    border: 2px solid #7c3aed;
+    border-radius: 12px;
+    background: #ede9fe;
 }
 
 li + li {
